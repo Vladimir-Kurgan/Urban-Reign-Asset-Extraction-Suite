@@ -1,0 +1,49 @@
+id	file_no	name	debug_name	status	model	collision	occlusion	light	ai_graph	object_positions	sound_banks	ambience	versus	versus_music	missions	cutscenes	test_mission_files
+0	01	CHINATOWN	CHINA TOWN	story cutscene	AFS0 1601 (5114624 B)	AFS0 1745 (64496 B)	AFS0 1608 (800 B)	AFS0 1593 (5760 B)	AFS0 522 (12012 B)	only in ppk (500 B)	stage01 dw00 fs00 dw05 fs05 dw02 fs02 dw10	bg01_01=bg01_01.adx			2 7 19 25 34 89	25	
+1	02	RESTAURANT	RESTAURANT	story cutscene	AFS0 1603 (4964496 B)	AFS0 564 (33984 B)	AFS0 1610 (272 B)	AFS0 1595 (5760 B)	AFS0 523 (6492 B)	only in ppk (732 B)	stage02 dw00 fs00 dw05 fs05 dw02 fs02 dw06 fs06	bg02_01=bg02_01.adx			71 88	6	114
+2	03	SCRAPYARD	SCRAPPED CAR	story versus cutscene	AFS0 1604 (3986192 B); stage003	AFS0 1746 (50320 B); stage003	AFS0 1611 (48 B); stage003	AFS0 1596 (5760 B); stage003	AFS0 524 (512 B); stage003	only in ppk (256 B); stage003	stage03 dw01 fs01 dw00 fs00 dw05 fs05 dw07 fs07 dw09 fs09 dw11	bg03_01=bg03_01.adx	yes	dc024_remix	30 35 42 54	7 8 208 209	
+3	04	WAREHOUSE	WAREHOUSE	story versus cutscene	only in ppk (3119520 B); stage004	AFS0 1747 (39424 B); stage004	only in ppk (272 B); stage004	only in ppk (5760 B); stage004	AFS0 525 (1264 B); stage004	only in ppk (1740 B); stage004	stage04 dw00 fs00 dw05 fs05 dw02 fs02 dw09 fs09 dw10	bg04_01=bg04_01.adx	yes	dc043	9 20 24 44 48 66 82	203	
+4	05	HIDEOUT	GLENN'S HIDEOUT	story cutscene	only in ppk (5614736 B)	AFS0 1748 (22560 B)	only in ppk (352 B)	only in ppk (5760 B)	AFS0 526 (1626 B)	only in ppk (648 B)	stage05 dw00 fs00 dw05 fs05 dw02 fs02 dw06 fs06 dw09 fs09 dw10	bg05_01=bg05_01.adx			4 13 21 27 28 36	204 205 206	
+5	06	BAR	BAR	story cutscene	only in ppk (3076384 B)	AFS0 1749 (17008 B)	only in ppk (912 B)	only in ppk (5760 B)	AFS0 527 (1532 B)	only in ppk (1544 B)	stage06 dw00 fs00 dw02 fs02	bg06_01=bg06_01.adx			3 11 14 18 22 53	201 213	
+6	07	SOUTHEND	SOUTH END	story	only in ppk (4358512 B)	AFS0 1750 (68352 B)	only in ppk (416 B)	only in ppk (5760 B)	AFS0 528 (14026 B)	only in ppk (784 B)	stage07 dw00 fs00 dw05 fs05 dw02 fs02 dw11 dw10	bg07_01=bg07_01.adx			5 8 17		4
+7	08	SUBWAY STATION	SUBWAY	story cutscene	only in ppk (3596336 B)	AFS0 1751 (26896 B)	only in ppk (1168 B)	only in ppk (5760 B)	AFS0 529 (3570 B)	only in ppk (452 B)	stage08 dw00 fs00 dw05 fs05 dw09 fs09 dw11	bg08_01=bg08_01.adx			39 41 45 63	210 211 215	
+8	09	MOTEL	SHOPPING CENTER 1	story cutscene	only in ppk (3693856 B)	AFS0 1752 (65600 B)	only in ppk (688 B)	only in ppk (5760 B)	AFS0 530 (14332 B)	only in ppk (768 B)	stage09 dw00 fs00 dw05 fs05 dw04 fs04 dw08 fs08 dw11	bg09_01=bg09_01.adx			15 26 29	202 207	1
+9	10	MOTEL	SHOPPING CENTER 2	story cutscene	only in ppk (3878976 B)	AFS0 1753 (63104 B)	only in ppk (688 B)	only in ppk (5760 B)	AFS0 531 (21880 B)	only in ppk (768 B)	stage10 dw00 fs00 dw05 fs05 dw04 fs04 dw08 fs08 dw11	bg10_01=bg10_01.adx			6 10	200	1
+10	11	BACK ALLEY	BACK ALLEY	story cutscene	AFS0 1602 (3173696 B)	AFS0 1754 (29872 B)	AFS0 1609 (560 B)	AFS0 1594 (5760 B)	AFS0 532 (2968 B)	only in ppk (228 B)	stage11 dw00 fs00 dw05 fs05 dw02 fs02 dw09 fs09 dw11	bg11_01=bg11_01.adx			1 12 16 23 55 67	4 5 26	3
+11	12	SLUM	HOMELESS	story cutscene	only in ppk (2792064 B)	AFS0 1755 (84208 B)	only in ppk (656 B)	only in ppk (5760 B)	AFS0 533 (2456 B)	only in ppk (256 B)	stage12 dw00 fs00 dw05 fs05 dw02 fs02 dw04 fs04 dw11	bg12_01=bg12_01.adx			37 50 59 61	212	1
+12	13	ABANDONED BASEMENT	MEETING SPACE	story cutscene	AFS0 1607 (3881216 B)	AFS0 1756 (77888 B)	AFS0 1614 (288 B)	AFS0 1599 (5760 B)	AFS0 534 (4 B)	only in ppk (340 B)	stage13 dw00 fs00	bg13_01=bg13_01.adx			38 46 65 78	219	1
+13	14	CENTRAL SQUARE	CENTER CITY A	story	only in ppk (6050264 B)	AFS0 1757 (81488 B)	only in ppk (1360 B)	only in ppk (5760 B)	AFS0 535 (26204 B)	only in ppk (284 B)	stage14 dw00 fs00 dw05 fs05 dw04 fs04 dw11	bg14_01=bg14_01.adx			33 47 51 64		1
+14	15	SOUTHEND	SOUTH END(N)	story cutscene	only in ppk (4765328 B)	AFS0 1758 (71152 B)	only in ppk (704 B)	only in ppk (5760 B)	AFS0 536 (17150 B)	only in ppk (116 B)	stage15 dw00 fs00 dw05 fs05 dw02 fs02 dw11	bg15_01=bg15_01.adx			32 56 58 70 73	214 218	8
+15	16	MOTEL	SHOPPING CENTER(B)	story	only in ppk (4273328 B)	AFS0 1759 (77136 B)	only in ppk (864 B)	only in ppk (5760 B)	AFS0 537 (12544 B)	only in ppk (60 B)	stage16 dw00 fs00 dw05 fs05 dw04 fs04 dw09 fs09 dw11	bg16_01=bg10_01.adx			31 49 57 74		1
+16	17	APARTMENT ROOFTOP	APARTMENT	story cutscene	only in ppk (2946674 B)	AFS0 1760 (42544 B)	only in ppk (128 B)	only in ppk (5760 B)	AFS0 538 (5372 B)	only in ppk (60 B)	stage17 dw00 fs00 dw05 fs05	bg17_01=bg17_01.adx			69 77 83 92	217	2
+17	18	DOWNTOWN	CENTER CITY B	story	only in ppk (4136960 B)	AFS0 1761 (52800 B)	only in ppk (496 B)	only in ppk (5760 B)	AFS0 539 (12674 B)	only in ppk (144 B)	stage18 dw00 fs00 dw05 fs05 dw02 fs02 dw11 dw10	bg18_01=bg18_01.adx			40 43 52 60 62		2
+18	19	GREEN HILL	GREEN HILL	story cutscene	only in ppk (4485664 B)	AFS0 1762 (100128 B)	only in ppk (80 B)	only in ppk (5760 B)	AFS0 540 (41536 B)	only in ppk (172 B)	stage19 dw00 fs00 dw05 fs05 dw02 fs02	bg19_01=bg19_01.adx			68 72 81 90 91	216	1
+19	20	BORDIN BLDG.ROOFTOP	BOSS ROOF	story versus cutscene	only in ppk (2528444 B); stage020	AFS0 1763 (11632 B); stage020	only in ppk (304 B); stage020	only in ppk (5760 B); stage020		only in ppk (340 B); stage020	stage20 dw00 fs00 dw11	bg20_01=bg20_01.adx	yes	dc033	99	22 23	1
+20	21	UNDERGROUND PARKING	PARKING	story	only in ppk (2839072 B)	AFS0 1764 (51504 B)	only in ppk (448 B)	only in ppk (5760 B)	AFS0 541 (14804 B)	only in ppk (284 B)	stage21 dw00 fs00 dw05 fs05 dw02 fs02 dw11	bg21_01=bg21_01.adx			80 85 96		1
+21	22	BORDIN BLDG.TOP FLOOR	LAST BOSS FLOOR	story cutscene	only in ppk (3872176 B)	AFS0 1765 (19872 B)	only in ppk (576 B)	only in ppk (5760 B)	AFS0 542 (4424 B)	only in ppk (760 B)	stage22 dw05 fs05 dw02 fs02 dw06 fs06	bg22_01=bg22_01.adx			100	24	1
+22	23	BORDIN BLDG.ENTRANCE	GROUND FLOOR	story cutscene	only in ppk (2591280 B)	AFS0 1766 (39568 B)	only in ppk (640 B)	only in ppk (5760 B)	AFS0 543 (7600 B)	only in ppk (620 B)	stage23 dw00 fs00 dw05 fs05	bg23_01=bg23_01.adx			97 98	222	1
+23	24	BORDIN BLDG.MAIN GATE	LAST BOSS AREA	story cutscene	only in ppk (4767216 B)	AFS0 1767 (127280 B)	only in ppk (784 B)	only in ppk (5760 B)	AFS0 544 (39410 B)	only in ppk (228 B)	stage24 dw00 fs00 dw05 fs05 dw02 fs02 dw04 fs04 dw11	bg24_01=bg24_01.adx			76 86 94 95	221	3
+24	25	ABANDONED THEATER	THEATER	story cutscene	only in ppk (3884800 B)	AFS0 1768 (42448 B)	only in ppk (896 B)	only in ppk (5760 B)	AFS0 545 (2258 B)	only in ppk (284 B)	stage25 dw00 fs00 dw05 fs05 dw02 fs02	bg25_01=bg25_01.adx			75 79 84 87	220	3
+25	26	RESTAURANT	RESTAURANT(D)	story cutscene	only in ppk (4890400 B)	AFS0 1769 (33984 B)	only in ppk (224 B)	only in ppk (5760 B)	AFS0 546 (6500 B)	only in ppk (704 B)	stage26 dw00 fs00 dw05 fs05 dw02 fs02 dw06 fs06	bg26_01=bg02_01.adx			93	21	1
+26	27	WAREHOUSE	WAREHOUSE(VS)	cut: no model on disc		AFS0 1770 (38608 B)					stage27	bg27_01=bg04_01.adx					2
+27	28	DOJO	TAEKWONDO(VS)	versus	only in ppk (2190784 B); stage028	AFS0 1771 (20752 B); stage028	only in ppk (544 B); stage028	only in ppk (5760 B); stage028	AFS0 547 (3618 B); stage028	only in ppk (788 B); stage028	stage28 dw02 fs02 dw09 fs09	bg28_01=bg28_01.adx	yes	dc026			1
+28	29	BASKETBALL COURT	VS BATTLE 4	versus	only in ppk (5651184 B); stage029	AFS0 1772 (25168 B); stage029	only in ppk (288 B); stage029	only in ppk (5760 B); stage029	AFS0 548 (3952 B); stage029	only in ppk (60 B); stage029	stage29 dw00 fs00 dw04 fs03 dw05 fs05 dw11 dw10	bg29_01=bg29_01.adx	yes	dc034			1
+29	30	CITY PARK	VS BATTLE 5	versus	only in ppk (3573184 B); stage030	AFS0 1773 (89632 B); stage030	only in ppk (288 B); stage030	only in ppk (5760 B); stage030	AFS0 549 (4 B); stage030	only in ppk (60 B); stage030	stage30 dw00 fs00 dw04 fs04 dw11	bg30_01=bg30_01.adx	yes	dc030			
+30	31	CHINESE MARKET	VS BATTLE 6	versus	only in ppk (3898752 B); stage031	AFS0 1774 (32544 B); stage031	only in ppk (528 B); stage031	only in ppk (5760 B); stage031		only in ppk (172 B); stage031	stage31 dw01 fs01 dw00 fs00 dw05 fs05 dw02 fs02 dw09 fs09 dw11	bg31_01=bg31_01.adx	yes	dc015_remix			
+31	32	SCRAPYARD	SCRAPPED CAR(VS)	cut: no model on disc		AFS0 1775 (16864 B)					stage32 dw01 fs01 dw00 fs00 dw05 fs05 dw07 fs07 dw09 fs09 dw11						
+32	33		SPEECH MEETING	cutscene (NO MODEL)		AFS0 1776 (125072 B)										3	
+33	34		AURORA VISION	cut: no model on disc		AFS0 1777 (124976 B)											
+34	35		CITY HALL	cut: no model on disc		AFS0 1778 (63840 B)											
+35	36		KIDNAPPING	cut: no model on disc		AFS0 1779 (116640 B)											
+36	37		ARMY	cut: no model on disc		AFS0 1780 (124944 B)											
+37	38		STAGE1(B)	cut: no model on disc		AFS0 1781 (1760 B)											1
+38	39		STAGE2(B)	model on disc, no use found	AFS0 1606 (3689910 B)	AFS0 1782 (1760 B)	AFS0 1613 (48 B)	AFS0 1598 (5760 B)									
+39	40		STAGE3(B)	model on disc, no use found	AFS0 1605 (4208916 B)	AFS0 1783 (39744 B)	AFS0 1612 (256 B)	AFS0 1597 (5760 B)			dw00 fs00						
+40	41		STAGE4(B)	cut: no model on disc		AFS0 1784 (55328 B)					dw00 fs00 dw08 fs08						
+41	42		STAGE5(B)	cut: no model on disc		AFS0 1785 (100272 B)					dw00 fs00 dw02 fs02						
+42	43		STAGE6(B)	cut: no model on disc		AFS0 1786 (143088 B)											
+43	44		STAGE7(B)	cut: no model on disc		AFS0 1787 (6896 B)											
+44	45		THROW AWAY	cut: no model on disc		AFS0 1788 (117152 B)					dw00 fs00 dw05 fs05 dw02 fs02 dw04 fs04						
+52	53		STAGE 53	cut: no model on disc							dw00 fs00						
+58	59		STAGE 59	cut: no model on disc							dw00 fs00 dw05 fs05 dw02 fs02 dw04 fs04 dw10						
+59	60		STAGE 60	cut: no model on disc				AFS0 1600 (5760 B); select			dw00 fs00 dw05 fs05 dw02 fs02 dw10						
